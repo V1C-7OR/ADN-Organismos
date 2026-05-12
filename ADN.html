@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADN y ARN - Proyecto Educativo</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #141e30, #243b55);
+            color:white;
+        }
+
+        header{
+            text-align:center;
+            padding:30px;
+            background: rgba(0,0,0,0.4);
+        }
+
+        header h1{
+            font-size:45px;
+            margin:0;
+        }
+
+        header p{
+            font-size:20px;
+        }
+
+        .contenedor{
+            width:90%;
+            margin:auto;
+            padding:20px;
+        }
+
+        .tarjeta{
+            background: rgba(255,255,255,0.1);
+            padding:25px;
+            margin-top:25px;
+            border-radius:15px;
+            box-shadow:0 0 15px rgba(0,0,0,0.5);
+            transition:0.3s;
+        }
+
+        .tarjeta:hover{
+            transform: scale(1.01);
+        }
+
+        h2{
+            color:#00e5ff;
+        }
+
+        img{
+            width:100%;
+            max-width:500px;
+            display:block;
+            margin:auto;
+            border-radius:15px;
+        }
+
+        ul{
+            line-height:1.8;
+        }
+
+        table{
+            width:100%;
+            border-collapse: collapse;
+            margin-top:15px;
+        }
+
+        table, th, td{
+            border:1px solid white;
+        }
+
+        th{
+            background:#00bcd4;
+            color:black;
+        }
+
+        th, td{
+            padding:10px;
+            text-align:center;
+        }
+
+        button{
+            background:#00e5ff;
+            border:none;
+            padding:12px 20px;
+            border-radius:10px;
+            font-size:16px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#00bcd4;
+        }
+
+        #dato{
+            margin-top:15px;
+            font-size:18px;
+            color:#ffff99;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+            background: rgba(0,0,0,0.4);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🧬 ADN Y ARN</h1>
+        <p>Proyecto educativo sobre genética molecular</p>
+    </header>
+
+    <div class="contenedor">
+
+        <!-- ADN -->
+
+        <div class="tarjeta">
+
+            <h2>¿Qué es el ADN?</h2>
+
+            <p>
+                El ADN (Ácido Desoxirribonucleico) es la molécula que almacena
+                la información genética de los seres vivos.
+            </p>
+
+            <p>
+                Se encuentra principalmente en el núcleo celular y contiene
+                las instrucciones necesarias para el funcionamiento del organismo.
+            </p>
+
+        </div>
+
+        <div class="tarjeta">
+
+            <h2>🧪 Estructura del ADN</h2>
+
+            <p>
+                El ADN tiene forma de doble hélice y está formado por cuatro bases:
+            </p>
+
+            <ul>
+                <li>Adenina (A)</li>
+                <li>Timina (T)</li>
+                <li>Citosina (C)</li>
+                <li>Guanina (G)</li>
+            </ul>
+
+            <p>
+                La Adenina siempre se une con Timina y la Citosina con Guanina.
+            </p>
+
+        </div>
+
+        <div class="tarjeta">
+
+            <h2>🔬 Funciones del ADN</h2>
+
+            <ul>
+                <li>Guardar información genética.</li>
+                <li>Transmitir características hereditarias.</li>
+                <li>Controlar las actividades celulares.</li>
+                <li>Dirigir la producción de proteínas.</li>
+            </ul>
+
+        </div>
+
+        <!-- ARN -->
+
+        <div class="tarjeta">
+
+            <h2>¿Qué es el ARN?</h2>
+
+            <p>
+                El ARN (Ácido Ribonucleico) es una molécula relacionada con el ADN.
+                Su principal función es ayudar en la fabricación de proteínas.
+            </p>
+
+            <p>
+                El ARN puede encontrarse tanto en el núcleo como en el citoplasma
+                de la célula.
+            </p>
+
+        </div>
+
+        <div class="tarjeta">
+
+            <h2>🧬 Estructura del ARN</h2>
+
+            <p>
+                El ARN es parecido al ADN, pero tiene algunas diferencias:
+            </p>
+
+            <ul>
+                <li>Está formado por una sola cadena.</li>
+                <li>Contiene Uracilo (U) en lugar de Timina (T).</li>
+                <li>Participa en la síntesis de proteínas.</li>
+            </ul>
+
+            <p>
+                Las bases del ARN son:
+            </p>
+
+            <ul>
+                <li>Adenina (A)</li>
+                <li>Uracilo (U)</li>
+                <li>Citosina (C)</li>
+                <li>Guanina (G)</li>
+            </ul>
+
+        </div>
+
+        <div class="tarjeta">
+
+            <h2>📚 Tipos de ARN</h2>
+
+            <ul>
+                <li><b>ARN mensajero (ARNm):</b> lleva información del ADN.</li>
+                <li><b>ARN ribosomal (ARNr):</b> forma parte de los ribosomas.</li>
+                <li><b>ARN de transferencia (ARNt):</b> transporta aminoácidos.</li>
+            </ul>
+
+        </div>
+
+        <!-- Comparación -->
+
+        <div class="tarjeta">
+
+            <h2>⚖ Diferencias entre ADN y ARN</h2>
+
+            <table>
+
+                <tr>
+                    <th>Característica</th>
+                    <th>ADN</th>
+                    <th>ARN</th>
+                </tr>
+
+                <tr>
+                    <td>Estructura</td>
+                    <td>Doble cadena</td>
+                    <td>Cadena simple</td>
+                </tr>
+
+                <tr>
+                    <td>Azúcar</td>
+                    <td>Desoxirribosa</td>
+                    <td>Ribosa</td>
+                </tr>
+
+                <tr>
+                    <td>Base exclusiva</td>
+                    <td>Timina</td>
+                    <td>Uracilo</td>
+                </tr>
+
+                <tr>
+                    <td>Función</td>
+                    <td>Guardar información genética</td>
+                    <td>Fabricar proteínas</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- Imagen -->
+
+        <div class="tarjeta">
+
+            <h2>🖼 Imagen</h2>
+
+            <!-- Cambia la imagen por la tuya -->
+            <img src="ARN 2.png" alt="ADN y ARN">
+
+        </div>
+
+        <!-- Importancia -->
+
+        <div class="tarjeta">
+
+            <h2>🌎 Importancia del ADN y ARN</h2>
+
+            <p>
+                El ADN y el ARN son fundamentales para la vida.
+                Gracias a ellos es posible estudiar enfermedades,
+                crear vacunas y comprender cómo funcionan los seres vivos.
+            </p>
+
+        </div>
+
+        <!-- Datos curiosos -->
+
+        <div class="tarjeta">
+
+            <h2>💡 Datos Curiosos</h2>
+
+            <button onclick="mostrarDato()">
+                Mostrar dato curioso
+            </button>
+
+            <p id="dato"></p>
+
+        </div>
+
+    </div>
+
+    <footer>
+        Proyecto educativo de Biología Molecular 🧬
+    </footer>
+
+    <script>
+
+        function mostrarDato(){
+
+            let datos = [
+
+                "El ADN humano tiene alrededor de 3 mil millones de pares de bases.",
+
+                "El ARN fue esencial para el desarrollo de las vacunas de ARNm.",
+
+                "El ADN de una sola célula puede medir aproximadamente 2 metros.",
+
+                "Todos los seres vivos utilizan ADN o ARN para transmitir información genética.",
+
+                "Las proteínas del cuerpo se producen gracias a la información del ADN y ARN."
+
+            ];
+
+            let numero = Math.floor(Math.random() * datos.length);
+
+            document.getElementById("dato").innerHTML = datos[numero];
+        }
+
+    </script>
+
+</body>
+</html>
